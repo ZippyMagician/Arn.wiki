@@ -12,7 +12,7 @@ What follows is a run-down of the entire base-syntax of **Arn**
 | Boolean | t, f |
 
 ## Important punctuation
-Any bracket, parenthesis, or quotations don't have to be terminated if the go to the end of the program
+Any bracket, parenthesis, or quotations don't have to be terminated if they go to the end of the program. Most spaces in programs can be removed without issues due to Arn's method of parsing punctuation and other scalars.
 ### func(args) := body
 Declares a function called func with args that runs body.
 ### a : b
