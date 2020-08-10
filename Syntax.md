@@ -22,8 +22,7 @@ Evaluates expressions a, b, and c as one expression, return c.
 
 ## Tips/Information
 ### Functions
-Defined in a manner similar to: `zip(_, y) := @ y; zip [1 2] [3 4]`
-If only one variable is passed, you can use no (...) after the function name, and can use the argument as if it is a variable named \_ (including all assumptions, as explained later)
+Defined in a manner similar to: `zip(_, y) := @ y` and called like this: `zip [1 2] [3 4]
 ### Prefixes, Infixes, and Suffixes
 Similar to **Raku's** system
 These will greatly shorten different operations that would otherwise be much longer
