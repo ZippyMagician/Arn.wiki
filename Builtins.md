@@ -25,7 +25,7 @@ min(_) := :>(?0
 * `in` -> separated by line
 ### Interleave string
 ```
-intr(_, sep) := |{|sep}\ :! c
+intr(_, sep) := |{|sep}\
 ```
 ### Factorial function
 ```
