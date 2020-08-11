@@ -9,6 +9,7 @@
 | `:s` | Splits on spaces |
 | `:{` | First item in array |
 | `:}` | Last item in array |
+| `:@` | Group array based on frequency `[1 2 1 1 2 5]:@` -> `[[1 1 1] [2 2] [5]]` (not necessarily sorted) |
 
 ## Format syntax
 | Character | Description |
