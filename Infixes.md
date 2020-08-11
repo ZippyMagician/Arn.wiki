@@ -27,3 +27,4 @@ I will refer to the first expression as `F` and the second as `S`
 | `&` | Asserts that `F` has property `S` |
 | `@:` | Removes first instance of `S` from `F` |
 | `?` | Get `S` index of `F` |
+| `:i` | Get the index of `S` in `F` |
