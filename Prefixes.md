@@ -5,7 +5,7 @@ Prefixes are placed before an expression in an Arn program.
 | :----: | :---------: |
 | `\` | Folds based on passed infix, or maps based on passed block. Can map and then fold by providing an(some) infix(es) followed by the block. Example fold: `-3+\ [1,2,5,9]` -> `1 -3+ 2 -3+ 5 -3+ 9` -> `8` |
 | `!!` | Reverse expression |
-| `n` | Negate; `-1 * expr` |
+| `n_` | Negate; `-1 * expr` |
 | `!` | Boolean negate |
 | `:v` | Floor; `:v 4.75` yields `4` |
 | `:^` | Ceiling; `:^ 4.75` yields `5` |
