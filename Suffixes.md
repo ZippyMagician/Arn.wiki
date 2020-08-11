@@ -7,6 +7,8 @@
 | `^*` | Asserts that the expression is a perfect square |
 | `:n` | Splits on newlines |
 | `:s` | Splits on spaces |
+| `:{` | First item in array |
+| `:}` | Last item in array |
 
 ## Format syntax
 | Character | Description |
