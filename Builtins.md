@@ -12,11 +12,11 @@ An empty string
 ## Functions
 ### Maximum function
 ```
-max(_) := :<(?0
+max(_) := (:<):{
 ```
 ### Minimum function
 ```
-min(_) := :>(?0
+min(_) := (:>):{
 ```
 ### Print to stdout
 * `out` -> print with space
@@ -25,7 +25,7 @@ min(_) := :>(?0
 * `in` -> separated by line
 ### Interleave string
 ```
-intr(_, sep) := |{|sep}\
+intr(_, sep) := |\ (@| sep)
 ```
 ### Factorial function
 ```
