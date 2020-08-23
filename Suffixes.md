@@ -3,7 +3,7 @@
 | Symbol | Description |
 | :----: | :---------: |
 | `#` | Get length of expression |
-| `:_` | Perform base operations based on format (described below) |
+| `:_` | Perform base operations based on format (described below). Left here for posterity, but it is more of an infix. See `;` |
 | `^*` | Asserts that the expression is a perfect square |
 | `:n` | Splits on newlines |
 | `:s` | Splits on spaces |
