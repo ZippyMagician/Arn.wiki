@@ -44,3 +44,19 @@ Using a prefix, suffix, or infix that takes in a string/int and providing an arr
 ### Printing
 The final value of a program is automatically printed to stdout on termination of a program unless the final expression is followed by a semicolon.
 Users may also manually print to stdout using the builtin `out`/`outl` functions
+
+## Precedence
+Arn features 11 different precedence types (if that sounds like a lot, keep in mind Javascript has 20 and Python has 18).
+| `A` | `B` | `C` | `D` | `E` | `F` | `G` | `H` | `I` | `J` | `K` |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `.` | `^` | `*`, `/` | `%`, `@` | `:\|`, `:!` | `=>`, `->`, `:`, `:=`, `~` | `+`, `-` | `#`, `;`, `:_`, `.@` | `:n`, `:s`, `:}`, `:{`, `:@`, `^*`, `\|`, `!`, `n_`, `$`, `\`, `!!`, `:v`, `:^`, `++`, `--`, `:*`, `:/`, `:+`, `:-`, `:>`, `:<`, `\|:`, `$:`, `?.` | `=`, `!=`, `<`, `<=`, `>`, `>=` | `&&`, `\|\|`|
+
+Fixes that come first in this table will take priority over a different fix. For example
+```
+3 + 4 . fact
+```
+Will parse as
+```
+3 + (4 . fact)
+```
+Because the `.` has a higher precedence then the `+`.
