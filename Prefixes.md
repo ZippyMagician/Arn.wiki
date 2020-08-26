@@ -13,8 +13,12 @@ Prefixes are placed before an expression in an Arn program.
 | `--` | Decrement by 1 |
 | `:*` | Square expression |
 | `:/` | Square root of expression |
+| `:+` | Double |
+| `:-` | Halve |
 | `:>` | Sort list in ascending order |
 | `:<` | Sort list in descending order |
 | `$<block>` | Filter based on block |
 | `$:<block>` | Any operation; `(${})# > 0` |
 | `\|:` | Bifurcate string; `"hello!"` -> `["hel" "!ol"]` |
+| `~` | 1-range |
+| `?.` | Get random item in array |
