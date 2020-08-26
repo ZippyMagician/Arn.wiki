@@ -3,9 +3,11 @@ What follows are all of the builtin operations
 
 ## Variables
 ### pi
-First 20 digits of pi
+First 40 digits of pi
 ### e
-First 20 digits of Euler's Number
+First 40 digits of Euler's Number
+### phi
+First 40 digits of the Golden Ratio
 ### c
 An empty string
 
@@ -19,8 +21,7 @@ max(_) := (:<):{
 min(_) := (:>):{
 ```
 ### Print to stdout
-* `out` -> print with space
-* `outl` -> print with newline
+* `out` -> print with newline
 ### Read stdin
 * `in` -> separated by line
 ### Interleave string
@@ -37,4 +38,4 @@ mean(_) := (+\) / #
 ```
 ### Find mode of array
 ```
-mode(_) := :> :@ :{:{
+mode(_) := (:> :@) :{:{
