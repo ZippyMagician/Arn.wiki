@@ -13,14 +13,3 @@
 | `.}` | Drop array (return array - last element) |
 | `:@` | Group array based on frequency `[1 2 1 1 2 5]:@` -> `[[1 1 1] [2 2] [5]]` (not necessarily sorted) |
 | `.@` | Transposes array |
-
-## Format syntax
-| Character | Description |
-| :-------: | :---------: |
-| b | To binary |
-| h | To hex |
-| o | To octal |
-| B | From binary |
-| H | From hex |
-| O | From octal |
-| `0-9` | Must be first character in format; describes how long the integer will be |
