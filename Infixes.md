@@ -30,3 +30,14 @@ I will refer to the first expression as `F` and the second as `S`
 | `:i` | Get the index of `S` in `F` |
 | `;` | Perform base operations based on format (described below). |
 | `,` | Pair infix. E.G. `5, 6` returns `[5, 6]` |
+
+## Format syntax
+| Character | Description |
+| :-------: | :---------: |
+| b | To binary |
+| h | To hex |
+| o | To octal |
+| B | From binary |
+| H | From hex |
+| O | From octal |
+| `0-9` | Must be first character in format; describes how long the integer will be |
