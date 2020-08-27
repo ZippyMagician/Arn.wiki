@@ -28,4 +28,5 @@ I will refer to the first expression as `F` and the second as `S`
 | `@:` | Removes first instance of `S` from `F` |
 | `?` | Get `S` index of `F` |
 | `:i` | Get the index of `S` in `F` |
-| `;` | Synonym for the `:_` suffix (left for backwards compatability). `:_` will be removed eventually. |
+| `;` | Perform base operations based on format (described below). |
+| `,` | Pair infix. E.G. `5, 6` returns `[5, 6]` |
