@@ -23,3 +23,5 @@ The program is encoded using the following code page:
 | **`D_`** | `ô` | `õ` | `ö` | `÷` | `ø` | `ù` | `ú` | `û` | `ü` | `ý` | `þ` | `ÿ` | `Œ` | `œ` | `Š` | `š` |
 | **`E_`** | `Ÿ` | `Ž` | `ž` | `ƒ` | `ƥ` | `ʠ` | `ˆ` | `˜` | `–` | `—` | `‘` | `’` | `‚` | `“` | `”` | `„` |
 | **`F_`** | `†` | `‡` | `•` | `…` | `‰` | `‹` | `›` | `€` | `™` | `⁺` | `⁻` | `⁼` | ` ` | ` ` | ` ` | ` ` |
+
+Another method of encoding the shortening of builtin function names; each one will be shortened to one->two characters long, which will greatly improve compression rates if you use builtin functions. This is to help counteract the verbosity of using them.
