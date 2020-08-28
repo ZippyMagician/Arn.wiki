@@ -22,3 +22,4 @@ Prefixes are placed before an expression in an Arn program.
 | `\|:` | Bifurcate string; `"hello!"` -> `["hel" "!ol"]` |
 | `~` | 1-range |
 | `?.` | Get random item in array |
+| `#.` | Returns the first `n` primes |
