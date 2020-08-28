@@ -24,4 +24,4 @@ The program is encoded using the following code page:
 | **`E_`** | `Ÿ` | `Ž` | `ž` | `ƒ` | `ƥ` | `ʠ` | `ˆ` | `˜` | `–` | `—` | `‘` | `’` | `‚` | `“` | `”` | `„` |
 | **`F_`** | `†` | `‡` | `•` | `…` | `‰` | `‹` | `›` | `€` | `™` | `⁺` | `⁻` | `⁼` | ` ` | ` ` | ` ` | ` ` |
 
-Another method of encoding the shortening of builtin function names; each one will be shortened to one->two characters long, which will greatly improve compression rates if you use builtin functions. This is to help counteract the verbosity of using them.
+Another method of encoding the shortening of builtin function names; each one will be shortened to one->two characters long, which will greatly improve compression rates if you use builtin functions. This is to help counteract the verbosity of using them. (Credit to StackExchange user *Dominic van Essen* for coming up with this idea).
