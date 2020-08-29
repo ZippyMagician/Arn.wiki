@@ -13,4 +13,4 @@
 | `.}` | Drop array (return array - last element) |
 | `:@` | Group array based on frequency `[1 2 1 1 2 5]:@` -> `[[1 1 1] [2 2] [5]]` (not necessarily sorted) |
 | `.@` | Transposes array |
-| `.|` | Get absolute value |
+| `.\|` | Get absolute value |
