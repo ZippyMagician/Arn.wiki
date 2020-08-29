@@ -26,11 +26,11 @@ min(_) := (:>):{
 * `in` -> separated by line
 ### Interleave string
 ```
-intr(_, sep) := |\ (@| sep)
+intr(_, sep) := (|\ (@| sep))
 ```
 ### Factorial function
 ```
-fact(_) := *\ 1=>
+fact(_) := (*\ 1=>)
 ```
 ### Find mean of array
 ```
@@ -39,3 +39,8 @@ mean(_) := (+\) / #
 ### Find mode of array
 ```
 mode(_) := (:> :@) :{:{
+```
+### Get standard deviation of array
+```
+sdev(_) := :/mean (n{:*n - .mean}\)
+```
