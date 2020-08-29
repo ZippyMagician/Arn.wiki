@@ -23,3 +23,4 @@ Prefixes are placed before an expression in an Arn program.
 | `~` | 1-range |
 | `?.` | Get random item in array |
 | `#.` | Returns the first `n` primes |
+| `*.` | Factorizes the number, returns an array (sorted) |
