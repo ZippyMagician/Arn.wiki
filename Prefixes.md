@@ -19,6 +19,7 @@ Prefixes are placed before an expression in an Arn program.
 | `:<` | Sort list in descending order |
 | `$<block>` | Filter based on block |
 | `$:<block>` | Any operation; `(${})# > 0` |
+| `&.<block> N K` | Mutates `N` `K` times via the block |
 | `\|:` | Bifurcate string; `"hello!"` -> `["hel" "!ol"]` |
 | `~` | 1-range |
 | `?.` | Get random item in array |
