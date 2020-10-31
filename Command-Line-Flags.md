@@ -40,3 +40,9 @@ Will run as if the program was
 ```
 {+1}\
 ```
+# `-f`
+Returns the first entry in the final value returned by the program
+# `-l`
+Returns the last entry in the final value returned by the program
+# `-s`
+Returns the length of the final value returned by the program
