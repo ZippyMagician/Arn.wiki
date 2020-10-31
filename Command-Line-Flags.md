@@ -5,6 +5,8 @@ What follows are flags that can be used when calling the Arn interpreter in orde
 Packs the program into **Carn**, but does not run it.
 ### `-u <STRING>`
 Runs the following string as the program instead of taking a file as input
+### `-e`
+Evals STDIN as Arn code before it is used
 ### `--stdin <FILE>`
 Mark a file path where STDIN will be read from
 ## Implemented
@@ -27,7 +29,6 @@ Outputs
 1
 2
 ```
-## Experimental
 ### `-r`
 Change STDIN from `N` to the range `[1, N]`
 ### `-m`
