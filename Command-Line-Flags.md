@@ -1,0 +1,41 @@
+# Flags
+What follows are flags that can be used when calling the Arn interpreter in order to shorten certain tasks.
+## General purpose
+### `-c`
+Packs the program into **Carn**, but does not run it.
+### `-u <STRING>`
+Runs the following string as the program instead of taking a file as input
+### `--stdin <FILE>`
+Mark a file path where STDIN will be read from
+## Implemented
+### `-p <INT>`, `--precision <INT>`
+Sets the numeric precision to a certain decimal place
+### `-d`
+Set `STDIN` to the range `[1, 10]`
+### `-h`
+Set STDIN to the range `[1, 100]`
+### `-a`
+Wrap the program in `[...]`. For example:
+```
+[1 2]
+```
+Outputs
+```
+--WITH `-a`--
+1 2
+--WITHOUT `-a`--
+1
+2
+```
+## Experimental
+### `-r`
+Change STDIN from `N` to the range `[1, N]`
+### `-m`
+Executes the program like it's inside an anonymous block, mapped over STDIN. For example:
+```sh
+arn run -u "+1" -m
+```
+Will run as if the program was
+```
+{+1}\
+```
