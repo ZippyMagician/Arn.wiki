@@ -30,6 +30,7 @@ I will refer to the first expression as `F` and the second as `S`
 | `:i` | Get the index of `S` in `F` |
 | `;` | Perform base operations based on format (described below). |
 | `,` | Pair infix. E.G. `5, 6` returns `[5, 6]` |
+| `@` | Binds lone fix `S` onto every subset of `F`. Useful for saving bytes in shorter maps |
 
 ## Format syntax
 | Character | Description |
