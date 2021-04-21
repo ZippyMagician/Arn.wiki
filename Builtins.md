@@ -4,43 +4,30 @@ What follows are all of the builtin operations
 ## Variables
 ### pi
 First 40 digits of pi
-### e
+### E
 First 40 digits of Euler's Number
-### phi
-First 40 digits of the Golden Ratio
+### a
+Empty array
 ### c
-An empty string
+Empty string
+### Fi
+"Fizz"
+### Bu
+"Buzz"
 
 ## Functions
-### Maximum function
-```
-max(_) := (:<):{
-```
-### Minimum function
-```
-min(_) := (:>):{
-```
 ### Print to stdout
-* `out` -> print with newline
-### Read stdin
-* `in` -> separated by line
-### Interleave string
-```
-intr(_, sep) := (|\ (@| sep))
-```
+* `o` -> print with newline
 ### Factorial function
 ```
-fact(_) := (*\ 1=>)
+f := {*\~}
 ```
 ### Find mean of array
 ```
-mean(_) := (+\) / #
-```
-### Find mode of array
-```
-mode(_) := (:> :@) :{:{
+me := {(+\) / (#)}
 ```
 ### Get standard deviation of array
+Currently broken
 ```
-sdev(_) := :/mean (n{:*n - .mean}\)
+sdev := {:/(n{:*(n-.me)}\).me}
 ```
