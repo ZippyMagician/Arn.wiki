@@ -7,11 +7,13 @@ Packs the program into **Carn**, but does not run it.
 Runs the following string as the program instead of taking a file as input
 ### `-e`
 Evals STDIN as Arn code before it is used
-### `--stdin <FILE>`
-Mark a file path where STDIN will be read from
-## Implemented
+### `--cgans`
+Generates a CGCC answer (make sure to use other flags required when running this too)
+## Primary
 ### `-p <INT>`, `--precision <INT>`
 Sets the numeric precision to a certain decimal place
+### `-o <INT>`, `--oprecision <INT>`
+Sets the numeric precision for the outputted numbers
 ### `-d`
 Set `STDIN` to the range `[1, 10]`
 ### `-h`
