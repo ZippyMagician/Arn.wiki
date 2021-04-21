@@ -48,3 +48,13 @@ Returns the first entry in the final value returned by the program
 Returns the last entry in the final value returned by the program
 ### `-s`
 Returns the length of the final value returned by the program
+### `-x`
+Sums the final value
+### `-i`
+Indexes the final value based on STDIN
+### `-!`
+Boolean NOTS the final value
+### `-R`
+One-range fixes will go from `[1, N]` to `[0, N)`
+### `-F`
+Flatten the final value
