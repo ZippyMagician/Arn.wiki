@@ -19,6 +19,7 @@ An expression is a chain of fixes, such as `4 + 3 + 2 / 4`. Due to how Arn parse
 The next is `{ }`, which are called blocks. The most basic block looks almost identical to a group, in that it wraps some number of expressions. So what's the purpose? 
  * Firstly (this will be implemented once Arn 1.1 releases) you can call these as functions, (will be elaborated on later). 
  * Secondly, these can have a specific **key** attached to them. 
+
 When a block is evaluated, for example `{ + 3 }`, it defaults to having a key of `_` (this is the implied **variable** in Arn, we will talk about this in the next section). You can, however, provide it it's own key, which will allow you to prevent `_` from being overriden by the block. This will allow referencing some value passed into the block *as well as* the global `_`.
 ## Variables
 ### `_`
@@ -29,5 +30,11 @@ To see other defined variables, see [this page](https://github.com/ZippyMagician
 a := b
 ```
 where `a` is the variable name and `b` is the value it will hold.
+## Again, Sequences
+Now we can explain the other two types of sequences. The first is finite, and is written like so:
+```
+[<EXPRESSION>? {BLOCK} -> <EXPRESSION>]
+```
+For example, the first 10 numbers in the Fibonacci sequence: `[1, 1, {+} -> 10]`. TODO: Explain how `{+}` works
 ## Fixes
 TODO, they will be explained
