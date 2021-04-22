@@ -19,19 +19,23 @@ An expression is a chain of symbols, such as `4 + 3 + 2 / 4`. Due to how Arn par
 `( )` is (also) called a group (sorry couldn't think of a better name). It works exactly as you expect. Take this math expression: `4 * 3 + 2`. If you want to multiply 4 by 3 + 2, you would write `4 * (3 + 2)` instead. These are very simple.
 
 The next is `{ }`, which are called blocks. The most basic block looks almost identical to a group, in that it wraps some number of expressions. So what's the purpose? 
- * Firstly (this will be implemented once Arn 1.1 releases) you can call these as functions, (will be elaborated on later). 
- * Secondly, these can have a specific **key** attached to them. 
+ * These can have a specific **key** attached to them. 
 
 When a block is evaluated, for example `{ + 3 }`, it defaults to having a key of `_` (this is the implied **variable** in Arn, we will talk about this in the next section). You can, however, provide it it's own key, which will allow you to prevent `_` from being overriden by the block. This will allow referencing some value passed into the block *as well as* the global `_`.
 ## Variables
 ### `_`
 This is the primary variable in Arn, implied. It is initialized to STDIN, and is implied whenever a value is missing from an operation. For instance, `+3` is the same as `_+3`.
 ### Other variables
-To see other defined variables, see [this page](https://github.com/ZippyMagician/Arn/wiki/Builtins). (Once 1.1 arrives) you will be able to define variables with this syntax:
+To see other defined variables, see [this page](https://github.com/ZippyMagician/Arn/wiki/Builtins). You can define variables with this syntax:
 ```
 a := b
 ```
-where `a` is the variable name and `b` is the value it will hold.
+where `a` is the variable name and `b` is the value it will hold. To define and call a function,
+```
+a := + 3,
+4 . a
+```
+will correctly output 7.
 ## Again, Sequences
 Now we can explain the other two types of sequences. The first is finite, and is written like so:
 ```
