@@ -55,6 +55,8 @@ Indexes the final value based on STDIN
 ### `-!`
 Boolean NOTS the final value
 ### `-R`
-One-range fixes will go from `[1, N]` to `[0, N)`
+Converts STDIN `N` to `[0, N)`
 ### `-F`
 Flatten the final value
+### `-I`
+Gets index of STDIN within final value returned by program
