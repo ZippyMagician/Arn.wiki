@@ -70,3 +70,4 @@ Every command currently available in Arn.
 | `::` | `0` | `_ :: _` | **Compare adjacent values in array \<left\> and, if \<right\> evaluates to true, groups them** |
 | `@` | `0` | `_ @ _` | **Bind \<right\> to each value in \<left\>** |
 | `&` | `0` | `_ & _` | **Bind \<right\> to \<left\>** |
+| `:=` | `-1` | `_ := _` | **Assign expression \<right\> to \<left\>** |
