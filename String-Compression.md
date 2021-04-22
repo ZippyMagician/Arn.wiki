@@ -1,5 +1,4 @@
 # Details
-**REIMPLEMENTATION NEEDED**
 Strings are compressed based on the following list:
 ```
 abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ`1234567890-=[]\\;'/~@#$%^&*()_+{}|\"<>
