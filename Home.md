@@ -1,5 +1,5 @@
 # Arn
-[TUTORIAL (WIP)](https://github.com/ZippyMagician/Arn/wiki/Tutorial)
+[TUTORIAL](https://github.com/ZippyMagician/Arn/wiki/Tutorial)
 
 Arn is a golfing language designed to solve problems in as few bytes as possible; while it is certainly plausible to create a larger program in this language, it is not recommended. This language is still very early on in development, so please report any bugs in [Issues](https://github.com/ZippyMagician/Arn/issues).
 
