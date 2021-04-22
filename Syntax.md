@@ -25,8 +25,8 @@ These will greatly shorten different operations that would otherwise be much lon
 #### Variable assumptions
 Naming a variable/arg \_ will result in the following: it is assumed in any op where it is missing. Take this example:
 ```
-a := 14 
-_ := 3 
+a := 14,
+_ := 3,
 out + a 
 ```
 You can see that the \_ does not need to be explicitly passed to the infix `+`, it is assumed.
