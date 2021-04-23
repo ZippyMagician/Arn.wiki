@@ -36,7 +36,6 @@ Every command currently available in Arn.
 | `&.` | `4` | `&. _  _  _` | **Repeat \<r1\> \<r3\> times with initial value \<r2\>** |
 | `:i` | `4` | `_ :i _` | **Index of \<right\> in \<left\>** |
 | `!` | `4` | `! _` | **not \<right\>** |
-| `$` | `4` | `$ _  _` | **Filter \<r2\> with condition \<r1\>** |
 | `\` | `4` | `_ \ _` | **Fold + map op** |
 | `:v` | `4` | `:v _` | **Floor \<right\>** |
 | `:^` | `4` | `:^ _` | **Ceil \<right\>** |
@@ -49,7 +48,6 @@ Every command currently available in Arn.
 | `:>` | `4` | `:> _` | **Sort \<right\> in descending order** |
 | `:<` | `4` | `:< _` | **Sort \<right\> in ascending order** |
 | `\|:` | `4` | `\|: _` | **Bifurcate \<right\>** |
-| `$:` | `4` | `$: _  _` | **\<r2\>.any(\<r1\>)** |
 | `?.` | `4` | `?. _` | **Get random item within \<right\>** |
 | `#.` | `4` | `#. _` | **All primes up to \<right\>** |
 | `*.` | `4` | `*. _` | **All factors of \<right\>** |
@@ -70,4 +68,7 @@ Every command currently available in Arn.
 | `::` | `0` | `_ :: _` | **Compare adjacent values in array \<left\> and, if \<right\> evaluates to true, groups them** |
 | `@` | `0` | `_ @ _` | **Bind \<right\> to each value in \<left\>** |
 | `&` | `0` | `_ & _` | **Bind \<right\> to \<left\>** |
+| `$` | `0` | `$ _  _` | **Filter \<r2\> with condition \<r1\>** |
+| `$:` | `0` | `$: _  _` | **\<r2\>.any(\<r1\>)** |
+| `/:` | `0` | `/: _  _` | **Count of entries in \<r1\> that, when bound by \<r2\>, yield a truthy value** |
 | `:=` | `-1` | `_ := _` | **Assign expression \<right\> to \<left\>** |
