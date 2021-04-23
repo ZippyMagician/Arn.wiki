@@ -36,6 +36,18 @@ a := + 3,
 4 . a
 ```
 will correctly output 7.
+
+A small bit of advice: variables have no in-code differentiation from functions. Due to this, lets take the following example:
+```
+f := *\(~||[1]), ; The factorial function
+_ := 5,
+f
+```
+What would happen? It's simple: `f` operates on the global scope, and so will assume the code really looked liked this:
+```
+_ . f
+```
+This means the program will return 120, allowing you to save a byte by leaving out the `.`.
 ## Again, Sequences
 Now we can explain the other two types of sequences. The first is finite, and is written like so:
 ```
