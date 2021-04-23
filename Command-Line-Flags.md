@@ -9,6 +9,8 @@ Runs the following string as the program instead of taking a file as input
 Evals STDIN as Arn code before it is used
 ### `--cgans`
 Generates a CGCC answer (make sure to use other flags required when running this too)
+### `--debug`
+Prints some debug information before running the program to help pinpoint bugs
 ## Primary
 ### `-p <INT>`, `--precision <INT>`
 Sets the numeric precision to a certain decimal place
