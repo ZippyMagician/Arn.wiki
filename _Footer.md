@@ -1,1 +1,1 @@
-Currently represents version: `Preview-1.1.0`
+Currently represents version: `1.1.1`
