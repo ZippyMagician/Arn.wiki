@@ -4,7 +4,7 @@ Every command currently available in Arn.
 | :---: | :---: | :---: | :---: |
 | `.` | `11` | `_ . _` | **\<right\>(\<left\>)** |
 | `^` | `10` | `_ ^ _` | **\<left\> pow \<right\>** |
-| `,:` | `10` | `_ ,: _` | **[\<left\>, \<right\>]** |
+| `<>` | `10` | `_ <> _` | **[\<left\>, \<right\>]** |
 | `*` | `9` | `_ * _` | **\<left\> × \<right\>** |
 | `/` | `9` | `_ / _` | **\<left\> ÷ \<right\>** |
 | `%` | `8` | `_ % _` | **\<left\> mod \<right\>** |
@@ -20,7 +20,7 @@ Every command currently available in Arn.
 | `#` | `5` | `_ #` | **\<left\>.length** |
 | `;` | `5` | `_ ; _` | **Base conversion of \<left\> based on \<right\>** |
 | `:_` | `5` | `_ :_` | **Flatten \<left\>** |
-| `.@` | `5` | `_ .@` | **Transpose \<left\>** |
+| `:%` | `5` | `_ :%` | **Transpose \<left\>** |
 | `.\|` | `5` | `_ .\|` | **\|\<left\>\|** |
 | `.<` | `5` | `_ .<` | **Reverse \<left\>** |
 | `..` | `5` | `_ ..` | **Rangify \<left\>** |
@@ -55,6 +55,7 @@ Every command currently available in Arn.
 | `z` | `4` | `_ z _` | **Zip \<left\> and \<right\>** |
 | `#>` | `4` | `#> _` | **Dedup \<right\>** |
 | `#:` | `4` | `#: _` | **Dedup sieve** |
+| `?` | `4` | `_ ? _` | **\<left\>.nth(\<right\>)** |
 | `\|` | `3` | `_ \| _` | **Concat \<left\> and \<right\>, special case for arrays** |
 | `=` | `2` | `_ = _` | **\<left\> == \<right\>** |
 | `!=` | `2` | `_ != _` | **\<left\> != \<right\>** |
