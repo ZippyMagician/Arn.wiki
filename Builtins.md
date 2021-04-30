@@ -16,18 +16,38 @@ Empty string
 "Buzz"
 
 ## Functions
+*Note: the commas in the definitions are invalid syntax, they are merely there to show you that each function has a shortened and full name*
 ### Print to stdout
-* `o` -> print with newline
+* `o`, `out` -> print with newline
 ### Factorial function
 ```
-f := {*\~}
+f, fact := *\(~||[1])
 ```
 ### Find mean of array
 ```
-me := {(+\) / (#)}
+me, mean := (+\)/(#
+```
+### Get max of array
+```
+ma, max := (:>):{
+```
+### Get min of array
+```
+mi, min := (:<):{
+```
+### Get median of array
+```
+med, median := !#%2&&:-((:<&?--:-#)+{:<&?:-#)||:<&?:v:-#
 ```
 ### Get standard deviation of array
-Currently broken
 ```
-sdev := {:/(n{:*(n-.me)}\).me}
+sdev := :/((@v{:*(v-me)).me
+```
+### Take the cartesian product of [A, B]
+```
+crt, cartesian := :{@a{:}@a<>}&:_
+```
+### Check if all items in an array are equal
+```
+eq, equal := :@#=1
 ```
