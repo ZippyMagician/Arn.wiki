@@ -1,5 +1,5 @@
 # Arn tutorial
-What follows is my best attempt at a tutorial for Arn. I'll try and cover everything that you'll need to actually write programs. For reference, see [this page](https://github.com/ZippyMagician/Arn/wiki/Commands) for a list of all commands, their precedence, arg count, and description. In my opinion, everything is explained well in other pages, but I admit this goes a lot more thorough.
+What follows is my best attempt at a tutorial for Arn. I'll try and cover everything that you'll need to actually write programs. For reference, see [this page](https://github.com/ZippyMagician/Arn/wiki/Symbols) for a list of all symbols: their precedence, arg count, and description. In my opinion, everything is explained well in other pages, but I admit this goes a lot more thorough.
 
 ## Basic types
 Arn is composed of 3 basic types; strings, numbers, and sequences. Strings are composed simply by wrapping text in `"`. 
@@ -63,7 +63,7 @@ The identifier is how it's delimited in code, for example `:=` or `+`.
 
 The precedence is essentially PEMDAS for math but on a larger scale; every symbol has its own precedence. 
 
-Finally, rank controls how many expressions a symbol takes on either side of it. For instance, `!` has the rank of `0-1` (one arg on the right) and `&.` has the rank of `0-3`. You can view these all on [this page](https://github.com/ZippyMagician/Arn/wiki/Commands).
+Finally, rank controls how many expressions a symbol takes on either side of it. For instance, `!` has the rank of `0-1` (one arg on the right) and `&.` has the rank of `0-3`. You can view these all on [this page](https://github.com/ZippyMagician/Arn/wiki/Symbols).
 
 Now, we can get into some example programs.
 ## Programs
