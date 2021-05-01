@@ -1,4 +1,4 @@
-Every command currently available in Arn.
+Every symbol currently available in Arn.
 
 | `Symbol` | `Prec` | `Rank` | `About` |
 | :---: | :---: | :---: | :---: |
@@ -67,6 +67,7 @@ Every command currently available in Arn.
 | `\|\|` | `1` | `_ \|\| _` | **\<left\> \|\| \<right\> Yields \<left\> if truthy and \<right\> otherwise** |
 | `:` | `0` | `_ : _` | **Do \<left\> while \<right\> (left & right take previous left value as arg), yields final mutated value** |
 | `::` | `0` | `_ :: _` | **Compare adjacent values in array \<left\> and, if \<right\> evaluates to true, groups them** |
+| `??` | `0` | `_ ?? _  _` | **If \<r1\> then bind \<r2\> to \<left\>, else yield \<left\>** |
 | `@` | `0` | `_ @ _` | **Bind \<right\> to each value in \<left\>** |
 | `&` | `0` | `_ & _` | **Bind \<right\> to \<left\>** |
 | `$` | `0` | `$ _  _` | **Filter \<r2\> with condition \<r1\>** |
