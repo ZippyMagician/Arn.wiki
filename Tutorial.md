@@ -85,7 +85,23 @@ This program is an even-number sieve over the range `[1, _]`. It parses out to `
 0
 ```
 (We will talk about output after these programs)
-### More programs will be added
+### `::-.|=1`
+```
+::      Group by (evaluate right, group if truthy)
+  -       The two adjacent values subtracted
+   .|       Absolute value (difference)
+     =1   Equals one
+```
+For example, the input `[1 2 3 5 4 7 6 5 2 5 8]` will output
+```
+1 2 3
+5 4
+7 6 5
+2
+5
+8
+```
+### (More programs will be added)
 ## Output
 A string is outputted without the quotations around it (of course). 
 
