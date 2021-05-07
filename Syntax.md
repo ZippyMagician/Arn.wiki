@@ -12,7 +12,6 @@ What follows is a run-down of the entire base-syntax of **Arn**
 ## Important punctuation
 Any bracket, parenthesis, or quotations don't have to be terminated if they go to the end of the program. Most spaces in programs can be removed without issues due to Arn's method of parsing punctuation and other scalars.
 ### a := b
-**TODO**
 Declares entry named a with stored node b. Can be run as a function or passed normally
 ### (a, b, c)
 Evaluates expressions a, b, and c as one expression, return c.
@@ -25,9 +24,9 @@ These will greatly shorten different operations that would otherwise be much lon
 #### Variable assumptions
 Naming a variable/arg \_ will result in the following: it is assumed in any op where it is missing. Take this example:
 ```
-a := 14,
-_ := 3,
-out + a 
+a := 14
+_ := 3
++ a
 ```
 You can see that the \_ does not need to be explicitly passed to the infix `+`, it is assumed.
 #### Blocks
@@ -41,13 +40,13 @@ The final value of a program is automatically printed to stdout on termination o
 Users may also manually print to stdout using the builtin `o` function
 
 ## Precedence
-Arn features 11 different precedence levels. You can view them on the [Commands](https://github.com/ZippyMagician/Arn/wiki/Commands) page.
+Arn features 11 different precedence levels. You can view them on the [Symbols](https://github.com/ZippyMagician/Arn/wiki/Symbols) page.
 Fixes with a higher precedence are evaluated before lower precedence. For instance:
 ```
-3 + 4 . f
+3 + 4 . fact
 ```
 Will parse as
 ```
-3 + (4 . f)
+3 + (4 . fact)
 ```
 Because the `.` has a higher precedence then the `+`.
