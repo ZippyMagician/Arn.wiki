@@ -21,7 +21,7 @@ Empty string
 * `o`, `out` -> print with newline
 ### Factorial function
 ```
-f, fact := *\(~||[1])
+f, fact := ~||[1]&*\
 ```
 ### Find mean of array
 ```
@@ -29,13 +29,14 @@ me, mean := (+\)/(#
 ```
 ### Get max of array
 ```
-ma, max := (:>):{
+ma, max := :>&:{
 ```
 ### Get min of array
 ```
-mi, min := (:<):{
+mi, min := :<&:{
 ```
 ### Get median of array
+Uses a direct numerical method
 ```
 med, median := !#%2&&:-((:<&?--:-#)+{:<&?:-#)||:<&?:v:-#
 ```
