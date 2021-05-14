@@ -32,15 +32,15 @@ a := b
 ```
 where `a` is the variable name and `b` is the value it will hold. To define and call a function,
 ```
-a := + 3,
+a := + 3
 4 . a
 ```
 will correctly output 7.
 
 A small bit of advice: variables have no in-code differentiation from functions. Due to this, lets take the following example:
 ```
-f := *\(~||[1]), ; The factorial function
-_ := 5,
+f := *\(~||[1]) ## The factorial function
+_ := 5
 f
 ```
 What would happen? It's simple: `f` operates on the global scope, and so will assume the code really looked liked this:
