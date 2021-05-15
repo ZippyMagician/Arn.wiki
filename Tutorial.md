@@ -1,5 +1,5 @@
 # Arn tutorial
-What follows is my best attempt at a tutorial for Arn. I'll try and cover everything that you'll need to actually write programs. For reference, see [this page](https://github.com/ZippyMagician/Arn/wiki/Symbols) for a list of all symbols: their precedence, arg count, and description. In my opinion, everything is explained well in other pages, but I admit this goes a lot more thorough.
+What follows is my best attempt at a tutorial for Arn. I'll try and cover everything that you'll need to actually write programs. For reference, see [this page](https://github.com/ZippyMagician/Arn/wiki/Symbols) for a list of all symbols: their precedence, arg count, and description. You can also see [this page](https://github.com/ZippyMagician/Arn/wiki/Builtins). This goes a lot more in depth then anything else on the wiki.
 
 ## Basic types
 Arn is composed of 3 basic types; strings, numbers, and sequences. Strings are composed simply by wrapping text in `"`. 
