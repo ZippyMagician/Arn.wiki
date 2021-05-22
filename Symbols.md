@@ -36,7 +36,6 @@ Every symbol currently available in Arn.
 | `&.` | `4` | `&. _  _  _` | **Repeat \<r1\> \<r3\> times with initial value \<r2\>** |
 | `:i` | `4` | `_ :i _` | **Index of \<right\> in \<left\>** |
 | `!` | `4` | `! _` | **not \<right\>** |
-| `\` | `4` | `_ \ _` | **Fold + map op** |
 | `:v` | `4` | `:v _` | **Floor \<right\>** |
 | `:^` | `4` | `:^ _` | **Ceil \<right\>** |
 | `++` | `4` | `++ _` | **Inc \<right\>** |
@@ -56,6 +55,7 @@ Every symbol currently available in Arn.
 | `#>` | `4` | `#> _` | **Dedup \<right\>** |
 | `#:` | `4` | `#: _` | **Dedup sieve** |
 | `?` | `4` | `_ ? _` | **\<left\>.nth(\<right\>)** |
+| `!.` | `4` | `!. _` | **Evaluate \<right\> as arn code** |
 | `\|` | `3` | `_ \| _` | **Concat \<left\> and \<right\>, special case for arrays** |
 | `=` | `2` | `_ = _` | **\<left\> == \<right\>** |
 | `!=` | `2` | `_ != _` | **\<left\> != \<right\>** |
@@ -72,5 +72,7 @@ Every symbol currently available in Arn.
 | `&` | `0` | `_ & _` | **Bind \<right\> to \<left\>** |
 | `$` | `0` | `$ _  _` | **Filter \<r2\> with condition \<r1\>** |
 | `$:` | `0` | `$: _  _` | **\<r2\>.any(\<r1\>)** |
-| `/:` | `0` | `/: _  _` | **Count of entries in \<r1\> that, when bound by \<r2\>, yield a truthy value** |
+| `/:` | `0` | `/: _  _` | **Count of entries in \<r2\> that, when bound by \<r1\>, yield a truthy value** |
+| `\` | `0` | `_ \ _` | **Fold + map op** |
+| `:\` | `0` | `_ :\ _` | **Cumulative fold + map op** |
 | `:=` | `-1` | `_ := _` | **Assign expression \<right\> to \<left\>** |
