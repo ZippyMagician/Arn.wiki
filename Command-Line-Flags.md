@@ -16,6 +16,26 @@ Prints some debug information before running the program to help pinpoint bugs
 Sets the numeric precision to a certain decimal place
 ### `-o <INT>`, `--oprecision <INT>`
 Sets the numeric precision for the outputted numbers
+### `-t`
+STDIN, when coerced to a sequence, must have multiple values. Instead of
+```
+_ := [A, ...B]
+```
+this will happen instead:
+```
+_ := A
+a := ...B
+```
+### `-T`
+STDIN, when coerced to a sequence, must have multiple values. Instead of
+```
+_ := [A, ...B]
+```
+this will happen instead:
+```
+a := A
+_ := ...B
+```
 ### `-d`
 Set `STDIN` to the range `[1, 10]`
 ### `-h`
